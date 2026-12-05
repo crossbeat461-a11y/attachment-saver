@@ -1,6 +1,9 @@
 Multi-Attachment Saver — ATN アップロード用 XPI
 
-最新: multi_attachment_saver-6.7.xpi（manifest 6.7）
+最新: multi_attachment_saver-6.8.xpi（manifest 6.8）
+
+6.8 の変更:
+- 表記を K-Tech Lab に統一（機能変更なし）
 
 6.7 の変更:
 - 未使用 permission（activeTab / notifications）を削除
