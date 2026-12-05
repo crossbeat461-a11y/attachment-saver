@@ -4,12 +4,12 @@ Thunderbird add-on that saves every attachment from the message you are reading 
 
 **Repository:** https://github.com/crossbeat461-a11y/attachment-saver  
 **Install (recommended):** [Thunderbird Add-ons — Multi-Attachment Saver](https://addons.thunderbird.net/ja/thunderbird/addon/multi-attachment-saver/)  
-**Landing page:** https://attachment-lp.vercel.app/  
-**Homepage:** https://k-tech-lab.vercel.app/
+**Landing page:** https://k-techlab.com/multi-attachment-saver/  
+**Homepage:** https://k-techlab.com/
 
 | | |
 | --- | --- |
-| Version | 6.7 |
+| Version | 6.8 |
 | Thunderbird | 115.0 or later |
 | Add-on ID | `K-saver@k-tech-studio.com` |
 | License | [Mozilla Public License 2.0](LICENSE) |
@@ -70,4 +70,4 @@ Thunderbird でメールを開いた状態で、次のいずれかから実行�
 
 ## Author
 
-K-Tech Studio — https://k-tech-lab.vercel.app/
+K-Tech Lab — https://k-techlab.com/

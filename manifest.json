@@ -3,8 +3,8 @@
   "name": "__MSG_extensionName__",
   "description": "__MSG_extensionDescription__",
   "default_locale": "ja",
-  "version": "6.7",
-  "author": "K-Tech-Studio",
+  "version": "6.8",
+  "author": "K-Tech Lab",
   "browser_specific_settings": {
     "gecko": {
       "id": "K-saver@k-tech-studio.com",
